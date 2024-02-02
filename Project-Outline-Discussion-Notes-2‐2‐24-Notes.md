@@ -5,7 +5,7 @@
 	- Animations
 - Turnbased Combat
 - ~4 characters in party
-- Horizon Zero Dawn (Scifi post apocalypse fantasy)
+- Horizon Zero Dawn/Nier(Scifi post apocalypse fantasy)
 ### What we will need
 - Story line (writing) -> Sean
 	- Define world and what areas we will need to design
