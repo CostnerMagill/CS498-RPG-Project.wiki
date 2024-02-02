@@ -17,9 +17,7 @@
 	- UI... Settings
 	- Turnbased Combat System
 	- Enemy AI (probably scripted or choreographed)
-- Extras
-        - Music
-        - Sound Effects
+- Extras (Music, Sound Effects)
 - Meetings
 	- Availability poll
 	- https://www.when2meet.com/?23484303-PANbv
