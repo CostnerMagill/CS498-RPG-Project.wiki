@@ -23,3 +23,13 @@
 ### Milestones
 1. Character that moves right animation looks right
 2. Create one starting area and have interactable elements
+
+Costner
+
+Justin
+
+Jake
+
+Sean
+- Sprites/Animations
+- Storyboarding
