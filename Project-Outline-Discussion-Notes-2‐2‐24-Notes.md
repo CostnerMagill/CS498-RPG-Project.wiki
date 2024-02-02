@@ -24,6 +24,7 @@
 1. Character that moves right animation looks right
 2. Create one starting area and have interactable elements
 
+### Project Roles
 Costner
 
 Justin
