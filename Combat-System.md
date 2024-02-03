@@ -11,8 +11,11 @@ Melee Signatures:
 - **Saber:** The Saber-type signature is an offensive Signature. It's the most widely used melee Signature in Arelsia's forces.
 
 Attack 1:
+
 Attack 2:
+
 Attack 3:
+
 - Gauntlet
 - Shield Disc
 Ranged Signatures:
