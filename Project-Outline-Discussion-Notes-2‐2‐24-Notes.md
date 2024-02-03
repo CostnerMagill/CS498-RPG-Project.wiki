@@ -1,7 +1,7 @@
 ### Objectives
 - 2D (legend of zelda/final fantasy)
 - GDScript
-- Pixel Art
+- Pixel Art (using Asperite)
 	- Animations
 - Turnbased Combat
 - ~4 characters in party
