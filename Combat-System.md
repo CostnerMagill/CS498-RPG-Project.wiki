@@ -4,3 +4,19 @@ The combat system will be turn-based. All four characters will be on screen at t
 ### Roadmap
 - Create UI for character moves, items, etc.
 - Enemy AI
+
+
+### Signatures
+Melee Signatures:
+- **Saber:** The Saber-type signature is an offensive Signature. It's the 
+- test
+	- tes
+- Gauntlet
+- Shield Disc
+Ranged Signatures:
+- Rifle
+- Bow
+- Catalyst
+Support Signatures:
+- Staff
+- Rune Dealer
