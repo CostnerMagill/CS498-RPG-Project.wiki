@@ -7,23 +7,4 @@ The combat system will be turn-based. All four characters will be on screen at t
 
 
 ### Signatures
-Melee Signatures:
-- **Saber:** The Saber-type signature is an offensive Signature. It's the most widely used melee Signature in Arelsia's forces.
-
-Attack 1: 
-
-Attack 2: 
-
-Attack 3: 
-
-Attack 4: 
-
-- Gauntlet
-- Shield Disc
-Ranged Signatures:
-- Rifle
-- Bow
-- Catalyst
-Support Signatures:
-- Staff
-- Rune Dealer
+https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJydlw/edit?usp=sharing
