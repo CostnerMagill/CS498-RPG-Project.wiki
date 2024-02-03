@@ -9,8 +9,8 @@ The combat system will be turn-based. All four characters will be on screen at t
 ### Signatures
 Melee Signatures:
 - **Saber:** The Saber-type signature is an offensive Signature. It's the 
-- test
 	- tes
+        - hi
 - Gauntlet
 - Shield Disc
 Ranged Signatures:
