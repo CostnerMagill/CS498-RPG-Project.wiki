@@ -8,9 +8,8 @@ The combat system will be turn-based. All four characters will be on screen at t
 
 ### Signatures
 Melee Signatures:
-- **Saber:** The Saber-type signature is an offensive Signature. It's the 
-	- tes
-        - hi
+- **Saber:** The Saber-type signature is an offensive Signature. It's the most widely used melee Signature in Arelsia's forces.
+* Hi
 - Gauntlet
 - Shield Disc
 Ranged Signatures:
