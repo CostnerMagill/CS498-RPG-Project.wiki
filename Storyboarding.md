@@ -51,7 +51,10 @@
 
 ### Vanguard's Delta Squad
 **Vanguard Agent Ezra**
+
 **Vanguard Agent Osiana**
+
 **Vanguard Agent Nara**
+
 
 
