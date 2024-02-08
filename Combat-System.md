@@ -10,14 +10,14 @@ The combat system will be turn-based. All four characters will be on screen at t
 https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJydlw/edit?usp=sharing
 ***
 **Claire (Master)**
-* HP: 5000
-* Aura Pool: 1600
-* Attack: 80
-* Aura Attack: 80
-* Defense: 80
-* Aura Defense: 80
-* Agility: 60
-* BST: 380
+> * HP: 5000
+> * Aura Pool: 1600
+> * Attack: 80
+> * Aura Attack: 80
+> * Defense: 80
+> * Aura Defense: 80
+> * Agility: 60
+> * BST: 380
 
 
 **Etho (Saber)**
