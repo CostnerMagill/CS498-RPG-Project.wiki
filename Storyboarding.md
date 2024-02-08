@@ -12,37 +12,37 @@
 
 
 **Etho Yuo**
-* Age: 21
-* Height: 5’ 8.5”
-* Gender: Male
-* Appearance: Messy short black hair; heterochromatic (light green and dark green); white skin
-* Aura Color: Green
-* Signature: Saber
-* Role: King
-* Relationships: Likes: (Kavya)  Loves: (Claire)  Indifferent: (Flynn)
-* Summary: Trained to be a warrior, Etho is one of Monarch’s “experiments”; however, through unknown means, he was able to escape her grasp and flee from her main empirical planet. He spent many years alone, traveling from planet to planet in search of Arelsia, a place someone told him to go to if he ever escaped. Soon enough, he found his way to Miara, and on his way to Arelsia, saved Claire from being killed by Monarch’s forces.
+* _Age:_ 21
+* _Height:_ 5’ 8.5”
+* _Gender:_ Male
+* _Appearance:_ Messy short black hair; heterochromatic (light green and dark green); white skin
+* _Aura Color:_ Green
+* _Signature:_ Saber
+* _Role:_ King
+* _Relationships:_ Likes: (Kavya)  Loves: (Claire)  Indifferent: (Flynn)
+* _Summary:_ Trained to be a warrior, Etho is one of Monarch’s “experiments”; however, through unknown means, he was able to escape her grasp and flee from her main empirical planet. He spent many years alone, traveling from planet to planet in search of Arelsia, a place someone told him to go to if he ever escaped. Soon enough, he found his way to Miara, and on his way to Arelsia, saved Claire from being killed by Monarch’s forces.
 	Although his brain is “scrambled”, his knowledge of war tactics surpasses most. He’s efficient and clean with his kills, using speed and power to overwhelm his opponents as a distinguished combatant. When partnered up with Claire’s strategies and Flynn and Kavya, his abilities surpass anything he could do on his own. After all, there is strength in numbers.
 
 **Flynn Haven**
-* Age: 21
-* Height: 5’ 11.5”
-* Gender: Male
-* Appearance: Short textured brown hair with orange tips; black fedora with a white ribbon and phoenix-like feather; amber eyes; white skin
-* Aura Color: Orange
-* Signature: Rune Dealer
-* Role: Jack
-* Relationships: Hates: (Etho) Likes: (Kavya, Claire)
-* Summary: Free and confident, yet quiet and insecure, Flynn finds pride in fighting in the war, feeling happy to serve Arelsia (or maybe that has to do with his father being one of three directors of the Arelsian’s army). Before joining the war, though, he spent his childhood with Claire and her family, having fun writing music alongside Claire’s stories. Once her family was murdered and she received her Master Signature, Flynn has done what he can to keep Claire and her innocent smile from being turned into a weapon of mass destruction by his father and the other directors.
+* _Age:_ 21
+* _Height:_ 5’ 11.5”
+* _Gender:_ Male
+* _Appearance:_ Short textured brown hair with orange tips; black fedora with a white ribbon and phoenix-like feather; amber eyes; white skin
+* _Aura Color:_ Orange
+* _Signature:_ Rune Dealer
+* _Role:_ Jack
+* _Relationships:_ Hates: (Etho) Likes: (Kavya, Claire)
+* _Summary:_ Free and confident, yet quiet and insecure, Flynn finds pride in fighting in the war, feeling happy to serve Arelsia (or maybe that has to do with his father being one of three directors of the Arelsian’s army). Before joining the war, though, he spent his childhood with Claire and her family, having fun writing music alongside Claire’s stories. Once her family was murdered and she received her Master Signature, Flynn has done what he can to keep Claire and her innocent smile from being turned into a weapon of mass destruction by his father and the other directors.
 	Flynn took up the support role of healing and buffing the team on the battlefield. Using his specialized spell tags, he controls the battlefield from behind the scenes, helping procure a victory while keeping Claire alive at all costs. What he enjoys most, though, is preparing a battlefield with traps. Either way, he turns the battle in their favor when needed most.
 
 **Kavya Collins**
-* Age: 21
-* Height: 5’ 5”
-* Gender: Female
-* Appearance: Long, black hair with blue highlights, put into a ponytail; blue eyes; warm brown skin
-* Aura Color: Blue
-* Signature: Catalyst
-* Role: Queen
-* Relationships: Likes: (Claire, Flynn)  Indifferent: (Etho)
-* Summary: Cheerfully naive, Kavya joined the war effort only months ago. Before, she was just a simple girl gaining education to become a healer. However, she has desired to do her part and help “more” by fighting on the field. Her dream wouldn’t come true if it weren’t for the numerous attacks on her life. Only Arelsian soldiers get their Aura Pools evaluated, so no one knew about the massive size of Kavya’s Aura Pool which was the reasoning for so many of Monarch’s forces going after her.
+* _Age:_ 21
+* _Height:_ 5’ 5”
+* _Gender:_ Female
+* _Appearance:_ Long, black hair with blue highlights, put into a ponytail; blue eyes; warm brown skin
+* _Aura Color:_ Blue
+* _Signature:_ Catalyst
+* _Role:_ Queen
+* _Relationships:_ Likes: (Claire, Flynn)  Indifferent: (Etho)
+* _Summary:_ Cheerfully naive, Kavya joined the war effort only months ago. Before, she was just a simple girl gaining education to become a healer. However, she has desired to do her part and help “more” by fighting on the field. Her dream wouldn’t come true if it weren’t for the numerous attacks on her life. Only Arelsian soldiers get their Aura Pools evaluated, so no one knew about the massive size of Kavya’s Aura Pool which was the reasoning for so many of Monarch’s forces going after her.
 	She joined Arelsia’s Special Forces under the invitation of Claire (they were classmates for a time!). Although she doesn’t know too much about the strategy and thinking of being in battle, she does her part by taking advantage of her Aura Pool to tank enemy attacks and provide protection to her teammates. This doesn’t mean she doesn’t dish out devastating magical attacks, some that literally flatten the battlefield.
