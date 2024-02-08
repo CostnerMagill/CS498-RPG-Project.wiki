@@ -1,0 +1,33 @@
+## Docket
+- Progress so far
+- Goals/Tasks
+- Project Roles
+- Create Godot project in git
+## Meeting Notes
+- Combat system will start with 1v1 combat.
+- Pokemon type speed combat ordering
+	- Only select move once it is the characters turn
+- Character stats
+	- HP, phy atk, mag atk, phy def, mag def, aura, speed
+- Roles
+	- Story/Music/Characters -> Sean 
+	- Background art -> Costner
+	- Combat -> Justin
+	- Dialogue -> Costner
+	- Inventory -> Jake
+	- Character Menu/In-game menu -> Jake
+- For next week have everyone try to get a sprite moving
+### Systems
+- Each character (players, enemies, npc) will be an object which will have its own stats, inventory, allegiance 
+	- Stats object
+	- Combat info object
+		- Contains weapon object
+		- Allegiance
+		- Order in Combat
+		- Isdead helper function to check hp value
+- Team object
+	- Inventory object
+		- Contains heal items and buffing items (hp, strength, weakness, aura)
+			- MVP is heal and aura
+	- Character array
+- Dialog systems
