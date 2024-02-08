@@ -11,7 +11,7 @@ https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJy
 ***
 ### Elsher Faction (Stats)
 **Claire (Master)**
-* HP: 5000
+* HP: 4000
 * Aura Pool: 1600
 * Attack: 80
 * Aura Attack: 80
