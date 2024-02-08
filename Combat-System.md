@@ -9,7 +9,7 @@ The combat system will be turn-based. All four characters will be on screen at t
 ### Signatures
 https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJydlw/edit?usp=sharing
 ***
-### Elsher Faction
+### Elsher Faction (Stats)
 **Claire (Master)**
 * HP: 5000
 * Aura Pool: 1600
