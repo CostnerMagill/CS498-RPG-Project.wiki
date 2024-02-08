@@ -21,7 +21,7 @@
 * _Relationships:_ Likes: (Kavya)  Loves: (Claire)  Indifferent: (Flynn)
 * _Summary:_ Trained to be a warrior, Etho is one of Monarch’s “experiments”; however, through unknown means, he was able to escape her grasp and flee from her main empirical planet. He spent many years alone, traveling from planet to planet in search of Arelsia, a place someone told him to go to if he ever escaped. Soon enough, he found his way to Miara, and on his way to Arelsia, saved Claire from being killed by Monarch’s forces.
 	Although his brain is “scrambled”, his knowledge of war tactics surpasses most. He’s efficient and clean with his kills, using speed and power to overwhelm his opponents as a distinguished combatant. When partnered up with Claire’s strategies and Flynn and Kavya, his abilities surpass anything he could do on his own. After all, there is strength in numbers.
-
+***
 **Flynn Haven**
 * _Age:_ 21
 * _Height:_ 5’ 11.5”
@@ -33,7 +33,7 @@
 * _Relationships:_ Hates: (Etho) Likes: (Kavya, Claire)
 * _Summary:_ Free and confident, yet quiet and insecure, Flynn finds pride in fighting in the war, feeling happy to serve Arelsia (or maybe that has to do with his father being one of three directors of the Arelsian’s army). Before joining the war, though, he spent his childhood with Claire and her family, having fun writing music alongside Claire’s stories. Once her family was murdered and she received her Master Signature, Flynn has done what he can to keep Claire and her innocent smile from being turned into a weapon of mass destruction by his father and the other directors.
 	Flynn took up the support role of healing and buffing the team on the battlefield. Using his specialized spell tags, he controls the battlefield from behind the scenes, helping procure a victory while keeping Claire alive at all costs. What he enjoys most, though, is preparing a battlefield with traps. Either way, he turns the battle in their favor when needed most.
-
+***
 **Kavya Collins**
 * _Age:_ 21
 * _Height:_ 5’ 5”
