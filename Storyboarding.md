@@ -46,3 +46,12 @@
 * _Relationships:_ Likes: (Claire, Flynn)  Indifferent: (Etho)
 * _Summary:_ Cheerfully naive, Kavya joined the war effort only months ago. Before, she was just a simple girl gaining education to become a healer. However, she has desired to do her part and help “more” by fighting on the field. Her dream wouldn’t come true if it weren’t for the numerous attacks on her life. Only Arelsian soldiers get their Aura Pools evaluated, so no one knew about the massive size of Kavya’s Aura Pool which was the reasoning for so many of Monarch’s forces going after her.
 	She joined Arelsia’s Special Forces under the invitation of Claire (they were classmates for a time!). Although she doesn’t know too much about the strategy and thinking of being in battle, she does her part by taking advantage of her Aura Pool to tank enemy attacks and provide protection to her teammates. This doesn’t mean she doesn’t dish out devastating magical attacks, some that literally flatten the battlefield.
+
+***
+
+### Vanguard's Delta Squad
+**Vanguard Agent Ezra**
+**Vanguard Agent Osiana**
+**Vanguard Agent Nara**
+
+
