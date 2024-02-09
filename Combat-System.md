@@ -44,7 +44,7 @@ https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJy
 
 
 **Kavya (Catalyst)**
-* HP: 6250
+* HP: 5250
 * Aura Pool: 2500
 * Attack: 70
 * Aura Attack: 70
