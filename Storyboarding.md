@@ -51,10 +51,36 @@
 
 ### Vanguard's Delta Squad
 **Vanguard Agent Ezra**
+* _Age:_ 18
+* _Height:_ 5’ 10”
+* _Gender:_ Male
+* _Appearance:_ Long, black hair; yellow left eye, dark brown right eye; olive skin 
+* _Aura Color:_ Yellow
+* _Signature:_ Master Signature (Birikama) Beer-ee-ka-muh
+* _Role:_ King
+* _Summary:_ One of the prime Cerebris created from the _____ Project. Ezra’s overzealous and harsh demeanor comes as the counterpart to his heightened strength. He wields a Master Signature called Birikama, a bionic arm resembling a railgun that fires destructive beams or overwhelming bullets of aura.
+
 
 **Vanguard Agent Osiana**
+* _Age:_ 18
+* _Height:_ 5’ 9”
+* _Gender:_ Female
+* _Appearance:_ Long, brown hair (up in a crown braid) with aqua highlights; aqua left eye, dark brown right eye; white skin
+* _Aura Color:_ Aqua
+* _Signature:_ EXP (Lacrastyr) Luh-kras-terr
+* _Role:_ Queen
+* _Summary:_ One of the prime Cerebris created from the _____ Project. Osania’s cold and calculating attitude comes as the counterpart to her heightened intelligence. She wields an experimental Signature called Lacrastyr, a mass of liquid smart metal that conforms to her will. 
+
+
 
 **Vanguard Agent Nara**
-
+* _Age:_ 16
+* _Height:_ 5’ 5.5”
+* _Gender:_ Female
+* _Appearance:_ Short brown hair (with a red flower clip); red left eye, dark brown right eye; white skin
+* _Aura Color:_ Red
+* _Signature:_ Master Signature (Efphere) Ef-free-air
+* _Role:_ Jack
+* _Summary:_ One of the prime Cerebris created from the _____ Project. Nara’s quiet and apprehensive headspace comes as the counterpart to her ??? She wields a Master Signature called Efphere, a staff that summons an Empheryan, an ancient creature of unknown origin, named ???. It resembles a warm-colored phoenix with four wings that grows flowers with its pollen.
 
 
