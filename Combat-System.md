@@ -20,7 +20,7 @@ https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJy
 ***
 ### Elsher Faction (Stats)
 **Claire (Master)**
-* HP: 100
+* HP: 3500
 * Physical Attack: 80
 * Aura Attack: 80
 * Physical Defense: 80
@@ -30,7 +30,7 @@ https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJy
 
 
 **Etho (Saber)**
-* HP: 160
+* HP: 4330
 * Physical Attack: 135
 * Aura Attack: 100
 * Physical Defense: 90
@@ -40,7 +40,7 @@ https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJy
 
 
 **Flynn (Rune Dealer)**
-* HP: 130
+* HP: 3980
 * Physical Attack: 80
 * Aura Attack: 110
 * Physical Defense: 80
@@ -50,7 +50,7 @@ https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJy
 
 
 **Kavya (Catalyst)**
-* HP: 200
+* HP: 5250
 * Physical Attack: 70
 * Aura Attack: 70
 * Physical Defense: 120
