@@ -8,7 +8,7 @@ The combat system will be turn-based. All four characters will be on screen at t
 Objective: To win a battle, you must simply reduce the HP stat of every opponent to at least 0.
 
 ### Damage Formula
-(((Level * Move Power) * ((User Attack * Attack Stat Change) / (Opponent Defense * Defense Stat Change)) / 10)
+(((User Level * Move Power) * ((User Attack * Attack Stat Change) / (Opponent Defense * Defense Stat Change)) / 10)
 
 ### Roadmap
 - Create UI for character moves, items, etc.
