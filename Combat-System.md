@@ -1,9 +1,9 @@
 ### Outline
 The combat system will be turn-based. All four characters will be on screen at the same time along with the enemies. Features of this combat will include:
-* Turn Tree - The Turn Tree is the order all characters in battle will execute their actions. The order of the characters in the Turn Tree will be dependent on their Agility stat (higher Agility = higher position in Turn Tree and vice versa). 
-* Character Stats - Every character has a list of stats (see further below). These are used in the calculation of damage. When it comes to raising and lowering stats, Physical Attack/Defense, Aura Attack/Defense, and Speed can all be raised or lowered by 6 stages. Each stage raises or lowers the stat by 50%.
-* Moves - Every Signature has a certain move set. Because each move uses Aura, the cost of each move is tied to the user's HP stat.
-* Items - Items can be used in place of a character's turn. Some items may include healing items, buff/debuff items, and other extraneous ability items.
+* _Turn Tree_ - The Turn Tree is the order all characters in battle will execute their actions. The order of the characters in the Turn Tree will be dependent on their Agility stat (higher Agility = higher position in Turn Tree and vice versa). 
+* _Character Stats_ - Every character has a list of stats (see further below). These are used in the calculation of damage. When it comes to raising and lowering stats, Physical Attack/Defense, Aura Attack/Defense, and Speed can all be raised or lowered by 6 stages. Each stage raises or lowers the stat by 50%.
+* _Moves_ - Every Signature has a certain move set. Because each move uses Aura, the cost of each move is tied to the user's HP stat.
+* _Items_ - Items can be used in place of a character's turn. Some items may include healing items, buff/debuff items, and other extraneous ability items.
 
 Objective: To win a battle, you must simply reduce the HP stat of every opponent to at least 0.
 
