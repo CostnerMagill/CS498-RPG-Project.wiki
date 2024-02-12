@@ -20,40 +20,40 @@ https://docs.google.com/spreadsheets/d/1QjvE2oifZsycptaWL4FFYm9QB0XxvzNjNN4DDNJy
 ***
 ### Elsher Faction (Stats)
 **Claire (Master)**
-* HP: 4000
+* HP: 100
 * Physical Attack: 80
 * Aura Attack: 80
 * Physical Defense: 80
 * Aura Defense: 80
 * Agility: 60
-* BST: 380
+* BST: 480
 
 
 **Etho (Saber)**
-* HP: 4800
+* HP: 160
 * Physical Attack: 135
 * Aura Attack: 100
 * Physical Defense: 90
 * Aura Defense: 90
 * Agility: 130
-* BST: 545
+* BST: 615
 
 
 **Flynn (Rune Dealer)**
-* HP: 3480
+* HP: 130
 * Physical Attack: 80
-* Aura Attack: 120
+* Aura Attack: 110
 * Physical Defense: 80
 * Aura Defense: 80
-* Agility: 110
-* BST: 470
+* Agility: 100
+* BST: 580
 
 
 **Kavya (Catalyst)**
-* HP: 5250
+* HP: 200
 * Physical Attack: 70
 * Aura Attack: 70
 * Physical Defense: 120
 * Aura Defense: 120
 * Agility: 80
-* BST: 460
+* BST: 660
