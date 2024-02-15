@@ -4,17 +4,18 @@
 - Press Tab to enter
 - Press z to go "forward"
 - Press x to go "back"
-### Inventory
 
-## Main menu
-
-## Combat Menu
-
-## Player Menu
+### Player Menu
 -XP
 - Name
 - Sprite?
 - Description of the Character
 - Attributes 
+
+### Inventory
+
+## Main menu
+
+## Combat Menu
 
 ## Shop Menu (Maybe, probably not)
