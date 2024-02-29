@@ -14,3 +14,4 @@ I want an array of creative puzzles that help toward the progression of the game
 9. As someone who plays lots of different games, I would like to play a game that challenges me to play differently than most games, so that my experience is unique.
 10. As a player, I would like a combat system that awards doing attack combos, so that that the combat would be more dynamic.
 11. As a player, I would want the backgrounds of the have a similar saturation, so that when I am playing the game I am not overwhelmed by an exaggerated palette.
+12. As player, I want the stats of party members and enemies to be transparent to me at all times so there is no frustration in battle.
