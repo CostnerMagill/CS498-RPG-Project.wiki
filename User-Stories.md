@@ -9,3 +9,6 @@ I want an array of creative puzzles that help toward the progression of the game
 4. Given I am playing an open world RPG, I would like for there to be a clear quest system that tells me what I need to do while still letting me experience the open elements of the game unobstructed.
 5. Given that I am playing an RPG with a turn based combat system, I would like for the combat system to give me relevant information about the current fight, such as the ordering of the attacks, and the relevant stats of the enemies, such as health, speed, and damage.
 6. Given that I am playing a retro game inspired RPG, I would like for an art style that is reminiscent of other previous games in the genre, while still being unique and interesting.
+7. As a player I want to see all the characters move with animations so that I feel like my character is moving in the world.
+8. As a detail-oriented gamer I want to be able to find hidden items or rooms around the world so that I feel rewarded for spending extra time immersed in the game.
+
