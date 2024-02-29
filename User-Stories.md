@@ -6,3 +6,6 @@ I want a strategic and engaging combat system with diverse abilities and tactica
 so that I can experience challenging battles that require skillful decision-making and strategic planning.
 3. As a player,
 I want an array of creative puzzles that help toward the progression of the game so that I can have a diverse experience in the overworld, learning about lore, while also enjoying another kind of game mechanic.
+4. Given I am playing an open world RPG, I would like for there to be a clear quest system that tells me what I need to do while still letting me experience the open elements of the game unobstructed.
+5. Given that I am playing an RPG with a turn based combat system, I would like for the combat system to give me relevant information about the current fight, such as the ordering of the attacks, and the relevant stats of the enemies, such as health, speed, and damage.
+6. Given that I am playing a retro game inspired RPG, I would like for an art style that is reminiscent of other previous games in the genre, while still being unique and interesting.
