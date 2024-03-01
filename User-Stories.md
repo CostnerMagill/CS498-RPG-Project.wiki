@@ -11,7 +11,7 @@ I want an array of creative puzzles that help toward the progression of the game
 6. Given that I am playing a retro game inspired RPG, I would like for an art style that is reminiscent of other previous games in the genre, while still being unique and interesting.
 7. As a player I want to see all the characters move with animations so that I feel like my character is moving in the world.
 8. Given that I am in the overworld, when I press the menu hotkey I am provided a menu that displays characters, inventory, options, save, and exit, no in game time has elapsed since opening the menu.
-9. As someone who plays lots of different games, I would like to play a game that challenges me to play differently than most games, so that my experience is unique.
+9. As someone who plays lots of different games, I would like exploration element that makes me interact with a side npc to gain an advantage, so that my experience is unique from someone who played linearly.
 10. As a player, I would like a combat system that awards doing attack combos, so that that the combat would be more dynamic.
 11. As a player, I would want the backgrounds of the have a similar saturation, so that when I am playing the game I am not overwhelmed by an exaggerated palette.
 12. As player, I want the stats of party members and enemies to be transparent to me at all times so there is no frustration in battle.
