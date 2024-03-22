@@ -1,7 +1,7 @@
 Crystal Cathedral Layout:
-Floor Five
-Floor Six
-Puzzle: Flow Control Main 1
+* Floor Five
+* Floor Six
+- Puzzle: Flow Control Main 1
 Floor Seven
 Main Encounter 1
 Floor Eight
