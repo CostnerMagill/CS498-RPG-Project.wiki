@@ -24,10 +24,10 @@ Lore: Whoever built the Cathedral had a deep understanding of how Aura flows thr
 - FC Main 1
 Primary Objective: Open the door to the next floor
 From ONE stream, fill ONE aquifer
-FC Main 2
+- FC Main 2
 Primary Objective: Open the door to the next floor
 From TWO streams, fill TWO aquifers
-FC Main 3
+- FC Main 3
 Primary Objective: Open the door to the next floor
 From FOUR streams, fill THREE aquifers
-Puzzle Plot Twist: The last door to the auditorium notates that TWELVE aquifers need to be filled. It also shows that some of the aquifers from the previous puzzles are now unfilled. That’s because the streams cascade down and interfere with the puzzles below. Not only that, but interactions with the other puzzles and the map have opened gaps in the floor that redirected water flows. Using this knowledge, Claire and the team must backtrack throughout the entirety of the Cathedral, find the last SIX remaining aquifers (THREE are just sitting out in the world not attached to a puzzle, and THREE are in secret puzzle locations/minor puzzle locations), and find a way to use the FOUR streams from the third puzzle to fill all TWELVE aquifers.
+- Puzzle Plot Twist: The last door to the auditorium notates that TWELVE aquifers need to be filled. It also shows that some of the aquifers from the previous puzzles are now unfilled. That’s because the streams cascade down and interfere with the puzzles below. Not only that, but interactions with the other puzzles and the map have opened gaps in the floor that redirected water flows. Using this knowledge, Claire and the team must backtrack throughout the entirety of the Cathedral, find the last SIX remaining aquifers (THREE are just sitting out in the world not attached to a puzzle, and THREE are in secret puzzle locations/minor puzzle locations), and find a way to use the FOUR streams from the third puzzle to fill all TWELVE aquifers.
