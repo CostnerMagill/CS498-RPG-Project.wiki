@@ -1,20 +1,20 @@
 Crystal Cathedral Layout:
 * Floor Five
-* Floor Six
-- Puzzle: Flow Control Main 1
-Floor Seven
+* Floor Six 
+Puzzle: Flow Control Main 1
+* Floor Seven
 Main Encounter 1
-Floor Eight
-Floor Nine
+* Floor Eight
+* Floor Nine
 Puzzle: Flow Control Main 2
-Floor Ten
+* Floor Ten
 Main Encounter 2
-Floor Eleven
+* Floor Eleven
 Puzzle: Flow Control Main 3
-Floor Twelve
+* Floor Twelve
 Main Encounter 3
-Auditorium
-Boss fight
+* Auditorium
+Boss fight wee
 
 Puzzles:
 Flow Control- The primary puzzle of the Cathedral; uses the cascading water flows from the top of the Cathedral to access various sections of the map.
