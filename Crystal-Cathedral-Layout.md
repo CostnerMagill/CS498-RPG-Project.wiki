@@ -16,8 +16,8 @@
 * Auditorium
   - Boss fight wee
 
-Puzzles:
-Flow Control- The primary puzzle of the Cathedral; uses the cascading water flows from the top of the Cathedral to access various sections of the map.
+### Puzzle: Flow Control
+The primary puzzle of the Cathedral; uses the cascading water flows from the top of the Cathedral to access various sections of the map.
 Lore: Whoever built the Cathedral had a deep understanding of how Aura flows throughout life itself. At the top of the Cathedral, the Auditorium, the Matrix creates water highly-infused with Aura. The lake of water cascades down through aqueducts built to sustain the various flora life growing on the outside of the Cathedral as well as providing water to the inhabitants. Once the water reached the bottom, it would evaporate, creating a thick layer of mist around the area that hid and protected the Cathedral from the “unworthy”. Those who came to the Cathedral to “enlighten” themselves used the various aqua-powered constructs to perform various activities as they learned to connect with the Aura that flows throughout all life, just as water does.
 	However, after the Calamity that wrecked the area, the Matrix’s ability to control the water has ceased. The mist shroud only covers the surface of the lake the ruins of the structure sit in. The aqueducts are in disarray, leaking water all throughout the ruins. Most of the mechanisms still function, leaving Claire and the team needing to solve them if they want to progress.
 - Puzzle Mechanics: The puzzles are laid out like mazes either on the floor or wall. The main objective of each puzzle is to redirect the water flow(s) to collect in specific aquifer(s). Once the designated aquifer(s) are filled, the action connected to them will occur.
