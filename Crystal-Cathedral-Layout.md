@@ -1,4 +1,4 @@
-Crystal Cathedral Layout:
+### Crystal Cathedral Layout:
 * Floor Five
 * Floor Six 
   - Puzzle: Flow Control Main 1
