@@ -22,7 +22,7 @@ Lore: Whoever built the Cathedral had a deep understanding of how Aura flows thr
 	However, after the Calamity that wrecked the area, the Matrix’s ability to control the water has ceased. The mist shroud only covers the surface of the lake the ruins of the structure sit in. The aqueducts are in disarray, leaking water all throughout the ruins. Most of the mechanisms still function, leaving Claire and the team needing to solve them if they want to progress.
 - Puzzle Mechanics: The puzzles are laid out like mazes either on the floor or wall. The main objective of each puzzle is to redirect the water flow(s) to collect in specific aquifer(s). Once the designated aquifer(s) are filled, the action connected to them will occur.
 - FC Main 1
-- - Primary Objective: Open the door to the next floor
+Primary Objective: Open the door to the next floor
 From ONE stream, fill ONE aquifer
 FC Main 2
 Primary Objective: Open the door to the next floor
