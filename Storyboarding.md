@@ -1,3 +1,10 @@
+### Script
+
+Below is a Google Doc to the script for the game:
+https://docs.google.com/document/d/17Of0Dd6fj1PuLSiG3gqgXQbiwPXht4tw11iM6v_fwpg/edit?usp=sharing
+
+###
+
 ### The Elsher Faction
 **Clarity “Claire” Elsher**
 * _Age:_ 21
