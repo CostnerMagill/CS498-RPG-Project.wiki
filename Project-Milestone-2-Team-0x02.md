@@ -5,7 +5,7 @@
 5. How did each team member contribute to this milestone?
 6. What did you learn or observe about the style, quantity or quality of the codebase that you were modifying? 
 7. What platform(s), compiler, and build flags (TILES, WEBTILES, FULLDEBUG, etc.) did you use for testing?
- 
+
 
 1. Repo (Master Branch): https://github.com/CostnerMagill/CS498-RPG-Project
 2. From our user stories we have implemented:
