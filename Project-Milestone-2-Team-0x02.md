@@ -16,3 +16,4 @@
 Connecting the party sub-menu to the pause menu was a big challenge that necessitated learning signals and clever communication between nodes in different scripts.
 4. For User Story 2, we plan to add idle animations for the battle scenes.
 5. Sean headed User Story 2, creating the character sprites and animations.
+6. 
