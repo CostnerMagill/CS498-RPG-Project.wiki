@@ -12,4 +12,4 @@
 	1. Given that I am playing a retro game inspired RPG, I would like for an art style that is reminiscent of other previous games in the genre, while still being unique and interesting.
 	2. As a player I want to see all the characters move with animations so that I feel like my character is moving in the world.
 	3. Given that I am in the overworld, when I press the menu hotkey I am provided a menu that displays characters, inventory, options, save, and exit, no in game time has elapsed since opening the menu.
-3. There was a small issue implementing user story 2 that involved importing the animation frames into Godot. To solve this, we exported each animation frame as its own png file.
+3. There was a small issue implementing User Story 2 that involved importing the animation frames into Godot. To solve this, we exported each animation frame as its own png file.
