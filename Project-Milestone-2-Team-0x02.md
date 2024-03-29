@@ -14,6 +14,6 @@
 	3. Given that I am in the overworld, when I press the menu hotkey I am provided a menu that displays characters, inventory, options, save, and exit, no in game time has elapsed since opening the menu.
 3. There was a small issue implementing User Story 2 that involved importing the animation frames into Godot. To solve this, we exported each animation frame as its own png file.
 Connecting the party sub-menu to the pause menu was a big challenge that necessitated learning signals and clever communication between nodes in different scripts.
-4. For User Story 2, we plan to add idle animations for the battle scenes.
+4.
 5. Sean headed User Story 2, creating the character sprites and animations.
 6. 
